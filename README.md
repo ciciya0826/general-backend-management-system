@@ -1,3 +1,5 @@
+通用后台管理系统
+技术栈：create-react-app脚手架、react-router-dom路由、react-redux、mockjs数据模拟、echarts、antd
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
